@@ -1666,6 +1666,8 @@
 
 ## others 
 
+- [MercuryWorkshop/epoxy-tls](https://github.com/MercuryWorkshop/epoxy-tls) - An encrypted proxy for browser javascript
+- [MercuryWorkshop/wisp-protocol](https://github.com/MercuryWorkshop/wisp-protocol) - Wisp is a low-overhead, easy to implement protocol for proxying multiple TCP/UDP sockets over a single websocket.
 - [bitwarden/agent-access](https://github.com/bitwarden/agent-access) - Agent Access is an open protocol, CLI tool, and SDK to provide agents with credentials without exposing their entire vault
 - [jseguillon/jseguillon-n8n-substrate-guide](https://github.com/jseguillon/jseguillon-n8n-substrate-guide) - 
 - [tailscale/tailcat](https://github.com/tailscale/tailcat) - like netcat, but over Tailscale's data plane, without Tailscale's control plane
