@@ -96,6 +96,7 @@
 - [hacking](#hacking)
 - [hacktoberfest](#hacktoberfest)
 - [home-assistant](#home-assistant)
+- [homebrew](#homebrew)
 - [html](#html)
 - [http](#http)
 - [https](#https)
@@ -110,7 +111,6 @@
 - [json](#json)
 - [kubernetes](#kubernetes)
 - [laravel](#laravel)
-- [latex](#latex)
 - [learning](#learning)
 - [library](#library)
 - [linux](#linux)
@@ -1117,6 +1117,10 @@
 - [gruberdev/homelab](https://github.com/gruberdev/homelab) - A self-managed ArgoCD homelab kubernetes cluster using Talos
 - [mikeroyal/Self-Hosting-Guide](https://github.com/mikeroyal/Self-Hosting-Guide) - Self-Hosting Guide. Learn all about  locally hosting (on premises & private web servers) and managing software applications by yourself or your organization. Including Cloud, LLMs, WireGuard, Automati
 
+## homebrew 
+
+- [supermochi64/earth64](https://github.com/supermochi64/earth64) - Turn any place on Earth into a Super Mario 64 ROM. Draw a rectangle on the map and your browser builds its streets, buildings, water and people into a playable N64 level. Runs in any N64 emulator; bri
+
 ## html 
 
 - [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
@@ -1164,6 +1168,7 @@
 
 ## javascript 
 
+- [supermochi64/earth64](https://github.com/supermochi64/earth64) - Turn any place on Earth into a Super Mario 64 ROM. Draw a rectangle on the map and your browser builds its streets, buildings, water and people into a playable N64 level. Runs in any N64 emulator; bri
 - [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
 - [juliangarnier/anime](https://github.com/juliangarnier/anime) - JavaScript animation engine
 - [wailsapp/wails](https://github.com/wailsapp/wails) - Create beautiful applications using Go
@@ -1383,10 +1388,6 @@
 ## laravel 
 
 - [coollabsio/coolify](https://github.com/coollabsio/coolify) - An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services on your own servers.
-
-## latex 
-
-- [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) - Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an applicat
 
 ## learning 
 
@@ -1673,6 +1674,7 @@
 
 ## others 
 
+- [qjoly/vitrine](https://github.com/qjoly/vitrine) - Self-hosted artifacts for teams: versioned, shareable web pages published by people and LLMs (MCP, OIDC).
 - [BareMetalVI/BareMetalVI](https://github.com/BareMetalVI/BareMetalVI) - Code frozen: development continues on a stable base. Please report bugs and attach logs in Issues; pull requests are closed. A console title running natively on Apple Silicon. Bring your own copy.
 - [Naitsabot/mise-gnucobol](https://github.com/Naitsabot/mise-gnucobol) - 
 - [MercuryWorkshop/epoxy-tls](https://github.com/MercuryWorkshop/epoxy-tls) - An encrypted proxy for browser javascript
@@ -1774,6 +1776,7 @@
 - [coreos/zincati](https://github.com/coreos/zincati) - Agent for Fedora CoreOS auto-updates
 - [zwin-project/zwin](https://github.com/zwin-project/zwin) - XR Windowing System on top of Wayland
 - [veloxpack/csi-driver-rclone](https://github.com/veloxpack/csi-driver-rclone) - CSI driver built on top of rclone bringing cloud storage mounts to your pods with ease.
+- [KiKaraage/cosmoneer](https://github.com/KiKaraage/cosmoneer) - proof-of-concept to bring COSMIC + Niri + Bluefin goodies together into a scroller desktop OS
 - [ByteAtATime/flare](https://github.com/ByteAtATime/flare) - Raycast-compatible launcher for Linux
 - [minisforum-docs/MS-R1-Docs](https://github.com/minisforum-docs/MS-R1-Docs) - Docs and play book for Minisforum MS-R1
 - [target/goalert](https://github.com/target/goalert) - Open source on-call scheduling, automated escalations, and notifications so you never miss a critical alert
