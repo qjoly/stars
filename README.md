@@ -615,7 +615,7 @@
 
 ## csharp 
 
-- [kaybi-gh/K7](https://github.com/kaybi-gh/K7) - Self-hosted media server for a small circle of family and friends.
+- [kaybi-gh/K7](https://github.com/kaybi-gh/K7) - K7 is a self-hosted media server for movies, series and music, with built-in discovery, requests and federation.
 
 ## css 
 
@@ -746,7 +746,7 @@
 - [sse-secure-systems/connaisseur](https://github.com/sse-secure-systems/connaisseur) - An admission controller that integrates Container Image Signature Verification into a Kubernetes cluster
 - [liketrek/TREK](https://github.com/liketrek/TREK) - The most complete open-source travel planner: real-time collaboration, bookings, budgets, packing lists, journals, offline PWA, SSO and an AI-ready MCP server, with planet-wide place search and routin
 - [project-angos/angos](https://github.com/project-angos/angos) - An OCI-compliant and Docker-compatible container registry.
-- [kaybi-gh/K7](https://github.com/kaybi-gh/K7) - Self-hosted media server for a small circle of family and friends.
+- [kaybi-gh/K7](https://github.com/kaybi-gh/K7) - K7 is a self-hosted media server for movies, series and music, with built-in discovery, requests and federation.
 - [containerd/stargz-snapshotter](https://github.com/containerd/stargz-snapshotter) - Fast container image distribution plugin with lazy pulling
 - [pranshuparmar/witr](https://github.com/pranshuparmar/witr) - Why is this running? Trace any process, port, container, or file back to what started it - CLI + TUI.
 - [not-first/restic-glance-extension](https://github.com/not-first/restic-glance-extension) - A glance dashboard widget to show information about the latest snapshot of a restic repo.
@@ -810,7 +810,7 @@
 ## dotnet 
 
 - [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox) - Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 lang
-- [kaybi-gh/K7](https://github.com/kaybi-gh/K7) - Self-hosted media server for a small circle of family and friends.
+- [kaybi-gh/K7](https://github.com/kaybi-gh/K7) - K7 is a self-hosted media server for movies, series and music, with built-in discovery, requests and federation.
 
 ## downloader 
 
@@ -1583,7 +1583,7 @@
 
 ## music 
 
-- [kaybi-gh/K7](https://github.com/kaybi-gh/K7) - Self-hosted media server for a small circle of family and friends.
+- [kaybi-gh/K7](https://github.com/kaybi-gh/K7) - K7 is a self-hosted media server for movies, series and music, with built-in discovery, requests and federation.
 - [anandprtp/Antra](https://github.com/anandprtp/Antra) - A desktop music library builder that turns Spotify, Youtube Music Apple Music, Amazon Music, Tidal, Qobuz, and Deezer links into fully tagged local library in FLAC, ALAC, Dolby Atmos, AAC, or MP3.
 - [imputnet/cobalt](https://github.com/imputnet/cobalt) - best way to save what you love
 
@@ -1674,6 +1674,7 @@
 
 ## others 
 
+- [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) - ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.
 - [qjoly/vitrine](https://github.com/qjoly/vitrine) - Self-hosted artifacts for teams: versioned, shareable web pages published by people and LLMs (MCP, OIDC).
 - [BareMetalVI/BareMetalVI](https://github.com/BareMetalVI/BareMetalVI) - Code frozen: development continues on a stable base. Please report bugs and attach logs in Issues; pull requests are closed. A console title running natively on Apple Silicon. Bring your own copy.
 - [Naitsabot/mise-gnucobol](https://github.com/Naitsabot/mise-gnucobol) - 
@@ -2285,7 +2286,7 @@
 - [super-phenix/superphenix](https://github.com/super-phenix/superphenix) - An Opensource IaaS/PaaS/SaaS platform based on Kubernetes. Build your own cloud provider wherever you want.
 - [mkamranr/reelforge](https://github.com/mkamranr/reelforge) - Turn a GitHub repository or Hugging Face model into a finished vertical reel: video, cover art and per-platform copy.
 - [r0073d-l053r/ProxMate](https://github.com/r0073d-l053r/ProxMate) - A lightweight, invite-only cloud dashboard built on Proxmox VE.
-- [kaybi-gh/K7](https://github.com/kaybi-gh/K7) - Self-hosted media server for a small circle of family and friends.
+- [kaybi-gh/K7](https://github.com/kaybi-gh/K7) - K7 is a self-hosted media server for movies, series and music, with built-in discovery, requests and federation.
 - [skyhook-io/radar](https://github.com/skyhook-io/radar) - The missing open-source Kubernetes UI with a built-in MCP server for AI agents. See what's broken, why, and what changed. Issues, Topology, event timeline, Helm, GitOps, live service traffic, and clus
 - [siyuan-note/siyuan](https://github.com/siyuan-note/siyuan) - An open-source, privacy-first, self-hosted knowledge workspace where humans and AI agents work together 开源、隐私优先、自托管的知识工作空间，让人与智能体在此协作
 - [nicotsx/zerobyte](https://github.com/nicotsx/zerobyte) - Backup automation for self-hosters. Built on top of restic
