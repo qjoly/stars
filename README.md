@@ -322,7 +322,7 @@
 
 ## animation 
 
-- [artemnovitckii/claude-animation-skills](https://github.com/artemnovitckii/claude-animation-skills) - Eleven Claude Code skills that make animations for reels, no footage needed: low-poly, Minecraft-style voxel, 3D cartoon explainer, Kurzgesagt-style space, Dan Koe line art, stick figure, minimal line
+- [artemnovitckii/claude-animation-skills](https://github.com/artemnovitckii/claude-animation-skills) - Sixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic, Vox, low-poly, Minecraft, Kurzgesagt and more. Type a skill name and your idea.
 - [juliangarnier/anime](https://github.com/juliangarnier/anime) - JavaScript animation engine
 - [3b1b/manim](https://github.com/3b1b/manim) - Animation engine for explanatory math videos
 - [nbedos/termtosvg](https://github.com/nbedos/termtosvg) - Record terminal sessions as SVG animations
@@ -481,7 +481,7 @@
 
 ## claude-code 
 
-- [artemnovitckii/claude-animation-skills](https://github.com/artemnovitckii/claude-animation-skills) - Eleven Claude Code skills that make animations for reels, no footage needed: low-poly, Minecraft-style voxel, 3D cartoon explainer, Kurzgesagt-style space, Dan Koe line art, stick figure, minimal line
+- [artemnovitckii/claude-animation-skills](https://github.com/artemnovitckii/claude-animation-skills) - Sixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic, Vox, low-poly, Minecraft, Kurzgesagt and more. Type a skill name and your idea.
 - [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox) - Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 lang
 - [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
 - [with-pebbly/aseprite-ai-artist](https://github.com/with-pebbly/aseprite-ai-artist) - Your coding agent paints pixel art in the Aseprite window you already have open. MCP server + skills for Claude Code, omp, Codex, Gemini CLI and Cursor — draws, looks at its work, animates and exports
@@ -498,7 +498,7 @@
 
 ## claude-skills 
 
-- [artemnovitckii/claude-animation-skills](https://github.com/artemnovitckii/claude-animation-skills) - Eleven Claude Code skills that make animations for reels, no footage needed: low-poly, Minecraft-style voxel, 3D cartoon explainer, Kurzgesagt-style space, Dan Koe line art, stick figure, minimal line
+- [artemnovitckii/claude-animation-skills](https://github.com/artemnovitckii/claude-animation-skills) - Sixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic, Vox, low-poly, Minecraft, Kurzgesagt and more. Type a skill name and your idea.
 - [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) - A skill to stop your coding agent from burying the answer. ADHD-friendly output.
 - [romainsimon/paperasse](https://github.com/romainsimon/paperasse) - 🇫🇷  Skills pour agents IA spécialisés dans la bureaucratie française : Comptable, Notaire, ...
 
@@ -1674,6 +1674,7 @@
 
 ## others 
 
+- [Bloom-FS/bloom](https://github.com/Bloom-FS/bloom) - Git-style branches, commits and merges for a whole file system: FUSE client, gRPC server on PostgreSQL and S3.
 - [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) - ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.
 - [qjoly/vitrine](https://github.com/qjoly/vitrine) - Self-hosted artifacts for teams: versioned, shareable web pages published by people and LLMs (MCP, OIDC).
 - [BareMetalVI/BareMetalVI](https://github.com/BareMetalVI/BareMetalVI) - Code frozen: development continues on a stable base. Please report bugs and attach logs in Issues; pull requests are closed. A console title running natively on Apple Silicon. Bring your own copy.
