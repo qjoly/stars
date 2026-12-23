@@ -1593,7 +1593,7 @@
 ## music 
 
 - [kaybi-gh/K7](https://github.com/kaybi-gh/K7) - K7 is a self-hosted media server for movies, series and music, with built-in discovery, requests and federation.
-- [anandprtp/Antra](https://github.com/anandprtp/Antra) - A desktop music library builder that turns Spotify, Youtube Music Apple Music, Amazon Music, Tidal, Qobuz, and Deezer links into fully tagged local library in FLAC, ALAC, Dolby Atmos, AAC, or MP3.
+- [antraverse/Antra](https://github.com/antraverse/Antra) - A desktop music library builder that turns Spotify, Youtube Music Apple Music, Amazon Music, Tidal, Qobuz, and Deezer links into fully tagged local library in FLAC, ALAC, Dolby Atmos, AAC, or MP3.
 - [imputnet/cobalt](https://github.com/imputnet/cobalt) - best way to save what you love
 
 ## mysql 
